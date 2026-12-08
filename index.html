@@ -13,15 +13,15 @@ header{max-width:900px;margin:auto;padding:36px 22px 18px}.brand{font-size:14px;
 <body>
 <header><div class="brand">Optix Privacy</div><h1>Gizlilik, açık ve anlaşılır.</h1><p class="intro">Optix'in kamera kullanımı, cihaz içi işleme, yerel kayıtlar, izinler ve üçüncü taraf hizmetleri hakkında güncel bilgiler.</p><div class="switch" role="group" aria-label="Language"><button id="trBtn" aria-pressed="true" onclick="setLang('tr')">Türkçe</button><button id="enBtn" aria-pressed="false" onclick="setLang('en')">English</button></div></header>
 <main><article><section id="tr" class="policy active"><h1>Optix Gizlilik Politikası</h1>
-<p><strong>Son güncelleme:</strong> 20 Kasım 2026</p>
-<p><strong>Uygulama sürümü:</strong> 1.4.3</p>
+<p><strong>Son güncelleme:</strong> 9 Aralık 2026</p>
+<p><strong>Uygulama sürümü:</strong> 1.4.4</p>
 <p><strong>Geliştirici:</strong> OnenStudioo</p>
 <p><strong>İletişim:</strong> onenstudioo@gmail.com</p>
 <p>Optix, Android telefonlarda ön kamerayı kullanarak kamera görüntüsünde birden fazla yüz bulunduğunda kullanıcıya uyarı vermek için tasarlanmış bir ekran gizliliği yardımcı uygulamasıdır. Optix yüz sayar; kişileri tanımaz veya kimliklerini belirlemez, biyometrik kimlik doğrulama yapmaz, göz hareketlerini ya da bir kişinin ekrana bakıp bakmadığını ölçmez. Algılama sonucu, başka bir kişinin ekranınızı gördüğünün kesin kanıtı değildir ve yanlış/eksik algılama olabilir.</p>
 <h2>1. Kısa özet</h2>
 <ul>
 <li>Kamera kareleri Optix tarafından cihaz üzerinde analiz edilir; Optix bunları fotoğraf veya video olarak kaydetmez, kendi sunucularına yüklemez ve paylaşmaz.</li>
-<li>Optix'in hesap, reklam, profil oluşturma veya kendi analitik/izleme sistemi bulunmaz.</li>
+<li>Optix'in kullanıcı hesabı veya kendi analitik/izleme sistemi bulunmaz. Uygulama Google AdMob reklamları içerir; reklam SDK'sı aşağıda açıklanan verileri işleyebilir.</li>
 <li>Optix konum, mikrofon, rehber veya dosya/depolama erişimi talep etmez.</li>
 <li>İstatistikler ve uygulama tercihleri cihazda, uygulamaya özel yerel alanda saklanır.</li>
 <li>Kamera koruması kullanıcı tarafından başlatılır. Telefon açıldığında veya uygulama açılır açılmaz kamera kendiliğinden başlatılmaz.</li>
@@ -52,7 +52,7 @@ header{max-width:900px;margin:auto;padding:36px 22px 18px}.brand{font-size:14px;
 <h2>7. İzinler</h2>
 <p>Optix Android'de aşağıdaki izinleri/servis yeteneklerini kullanabilir:</p>
 <ul>
-<li><strong>Kamera:</strong> Kullanıcı korumayı başlattığında ön kameradan görüntü alıp cihazda yüz saymak.</li>
+<li><strong>İnternet ve reklam kimliği:</strong> Reklam hizmetlerinin çalışması ve reklam ölçümü için kullanılabilir.</li><li><strong>Kamera:</strong> Kullanıcı korumayı başlattığında ön kameradan görüntü alıp cihazda yüz saymak.</li>
 <li><strong>Bildirimler:</strong> Koruma hizmeti, uyarılar ve isteğe bağlı seyahat önerisini bildirmek (Android 13 ve sonrası izin isteyebilir).</li>
 <li><strong>Kamera türü ön plan hizmeti:</strong> Koruma açıkken kamera kullanımını görünür biçimde sürdürmek.</li>
 <li><strong>Titreşim:</strong> Kullanıcı etkinleştirmişse uyarı titreşimi vermek.</li>
@@ -66,11 +66,16 @@ header{max-width:900px;margin:auto;padding:36px 22px 18px}.brand{font-size:14px;
 <li>Google Gizlilik Politikası: https://policies.google.com/privacy</li>
 <li>ML Kit Android veri açıklaması: https://developers.google.com/ml-kit/android-data-disclosure</li>
 </ul>
-<p>Optix'in kendi reklam ağı, analitik SDK'sı, kullanıcı hesabı, sunucusu veya veri broker entegrasyonu bulunmaz.</p>
+<p>Optix reklam sunmak için Google AdMob (Google Mobile Ads SDK) kullanır. Optix'in kendi reklam ağı, kullanıcı hesabı veya kullanıcı verilerini saklayan kendi sunucusu bulunmaz.</p>
+<h2>8.1. Reklamlar ve reklam verileri</h2>
+<p>Google Mobile Ads SDK reklam sunumu, reklam ölçümü, analiz ve sahtekarlığın önlenmesi amacıyla aşağıdaki verileri toplayabilir ve paylaşabilir:</p><ul>
+<li>IP adresinden tahmin edilebilen yaklaşık konum;</li><li>reklam görüntüleme, dokunma ve uygulama etkileşimleri;</li><li>kilitlenme günlükleri, teşhis ve diğer performans verileri;</li><li>Android reklam kimliği ve diğer cihaz veya uygulama kimlikleri.</li></ul>
+<p>Yaklaşık konumun IP adresinden çıkarılması, Optix'in GPS veya Android konum izni istediği anlamına gelmez. Kamera kareleri ve yerel koruma istatistikleri reklam hedefleme amacıyla AdMob'a gönderilmez. Reklam verileri Google ve ilgili reklam hizmeti sağlayıcıları tarafından kendi politikalarına göre işlenebilir. Google Mobile Ads SDK veri aktarımında şifreleme kullanır.</p>
+<p>Reklamların kişiselleştirilmesi bölgeye, kullanıcı tercihlerine ve geçerli onay durumuna bağlı olabilir. Android ayarlarından reklam kimliğinizi yönetebilir veya desteklenen cihazlarda silebilirsiniz. Kişiselleştirmeyi kapatmak tüm reklamları veya teknik veri işlemeyi durdurmayabilir. Google reklam tercihleri ve veri işleme hakkında:</p><ul><li><a href="https://policies.google.com/technologies/partner-sites">Google'ın iş ortaklarının sitelerinden ve uygulamalarından gelen verileri kullanması</a></li><li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK veri açıklaması</a></li><li><a href="https://myadcenter.google.com/">Google Reklam Merkezim</a></li></ul><p>Reklam hizmetlerinin veri işleme koşulları Google'ın gizlilik politikasına tabidir.</p>
 <h2>9. Veri paylaşımı, satış ve güvenlik</h2>
-<p>Optix kullanıcı verilerini satmaz veya reklam amacıyla profillemez. Optix tarafından oluşturulan yerel istatistikler ve tercihler üçüncü taraflara Optix tarafından aktarılmaz. Kamera verileri Optix tarafından ağ üzerinden iletilmez. Yerel veriler Android'in uygulama izolasyonu içinde saklanır; cihazınıza erişimi olan kişiler, cihaz güvenliği/işletim sistemi koşulları veya üçüncü taraf sistem bileşenleri bakımından mutlak güvenlik garantisi verilemez.</p>
+<p>OnenStudioo kullanıcı verilerini doğrudan satmaz ve kendi reklam profillerini oluşturmaz. Üçüncü taraf reklam SDK’sının veri toplama ve paylaşma uygulamaları 8.1 bölümünde açıklanmıştır. Optix tarafından oluşturulan yerel istatistikler ve tercihler üçüncü taraflara Optix tarafından aktarılmaz. Kamera verileri Optix tarafından ağ üzerinden iletilmez. Yerel veriler Android'in uygulama izolasyonu içinde saklanır; cihazınıza erişimi olan kişiler, cihaz güvenliği/işletim sistemi koşulları veya üçüncü taraf sistem bileşenleri bakımından mutlak güvenlik garantisi verilemez.</p>
 <h2>10. Saklama süresi</h2>
-<p>Optix'in kendi sunucularında kullanıcı verisi saklanmaz. Yerel istatistikler ve tercihler, siz sıfırlayana, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar cihazda kalabilir. İstatistik sıfırlama işlemi tercihlerinizi silmez.</p>
+<p>Optix'in kendi sunucularında kullanıcı verisi saklanmaz. Yerel istatistikler ve tercihler, siz sıfırlayana, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar cihazda kalabilir. İstatistik sıfırlama işlemi tercihlerinizi silmez. Google ve diğer reklam sağlayıcılarının işlediği verilerin saklama süreleri kendi politikalarına bağlıdır. Yerel verileri silmek bu sağlayıcılardaki verileri otomatik olarak silmez. Google verileriyle ilgili seçenekler için <a href="https://myaccount.google.com/">Google Hesabı</a> ve Google Gizlilik Politikası incelenebilir.</p>
 <h2>11. Çocukların gizliliği</h2>
 <p>Optix çocuklara özel tasarlanmamıştır ve çocuklardan bilerek kişisel bilgi toplamak amacı taşımaz.</p>
 <h2>12. Politika değişiklikleri</h2>
@@ -78,15 +83,15 @@ header{max-width:900px;margin:auto;padding:36px 22px 18px}.brand{font-size:14px;
 <h2>13. İletişim</h2>
 <p>Gizlilikle ilgili soru veya talepler: <strong>onenstudioo@gmail.com</strong></p>
 </section><section id="en" class="policy"><h1>Optix Privacy Policy</h1>
-<p><strong>Last updated:</strong> 20 November 2026</p>
-<p><strong>App version:</strong> 1.4.3</p>
+<p><strong>Last updated:</strong> 9 December 2026</p>
+<p><strong>App version:</strong> 1.4.4</p>
 <p><strong>Developer:</strong> OnenStudioo</p>
 <p><strong>Contact:</strong> onenstudioo@gmail.com</p>
 <p>Optix is an Android privacy helper that uses the front camera to alert you when more than one face is present in the camera view. Optix counts faces; it does not recognize or identify people, perform biometric authentication, measure eye movement, or determine whether someone is looking at your screen. A detection is not proof that another person can see your screen, and detections may be inaccurate or incomplete.</p>
 <h2>1. At a glance</h2>
 <ul>
 <li>Optix analyzes camera frames on your device. It does not record them as photos or videos, upload them to its own servers, or share them.</li>
-<li>Optix has no account system, advertising, user profiling, or first-party analytics/tracking system.</li>
+<li>Optix has no user account system or first-party analytics/tracking system. The app includes Google AdMob advertising; the advertising SDK may process data as described below.</li>
 <li>Optix does not request location, microphone, contacts, or file/storage access.</li>
 <li>Statistics and app preferences are stored locally in app-specific storage.</li>
 <li>Camera protection is started by the user. It does not start automatically when the phone boots or the app opens.</li>
@@ -117,7 +122,7 @@ header{max-width:900px;margin:auto;padding:36px 22px 18px}.brand{font-size:14px;
 <h2>7. Permissions</h2>
 <p>Optix may use these Android permissions or capabilities:</p>
 <ul>
-<li><strong>Camera:</strong> Capture front-camera frames and count faces on-device after you start protection.</li>
+<li><strong>Internet and advertising ID:</strong> May be used for advertising services and ad measurement.</li><li><strong>Camera:</strong> Capture front-camera frames and count faces on-device after you start protection.</li>
 <li><strong>Notifications:</strong> Show the protection service, alerts, and optional travel suggestions (may require permission on Android 13 and later).</li>
 <li><strong>Camera foreground service:</strong> Keep camera use visible while protection is active.</li>
 <li><strong>Vibration:</strong> Provide alert vibration when enabled.</li>
@@ -131,11 +136,15 @@ header{max-width:900px;margin:auto;padding:36px 22px 18px}.brand{font-size:14px;
 <li>Google Privacy Policy: https://policies.google.com/privacy</li>
 <li>ML Kit Android data disclosure: https://developers.google.com/ml-kit/android-data-disclosure</li>
 </ul>
-<p>Optix does not include its own advertising network, analytics SDK, account system, server, or data-broker integration.</p>
+<p>Optix uses Google AdMob (Google Mobile Ads SDK) to display ads. Optix has no advertising network of its own, user account system, or first-party server storing user data.</p>
+<h2>8.1. Advertising and advertising data</h2>
+<p>Google Mobile Ads SDK may collect and share the following data for ad delivery, advertising measurement, analytics and fraud prevention:</p><ul><li>approximate location inferred from IP address;</li><li>ad impressions, taps and app interactions;</li><li>crash logs, diagnostics and other performance data;</li><li>Android advertising ID and other device or app identifiers.</li></ul>
+<p>Inferring approximate location from an IP address does not mean Optix requests GPS or Android location permission. Camera frames and local protection statistics are not sent to AdMob for ad targeting. Advertising data may be processed by Google and relevant advertising service providers under their own policies. Google Mobile Ads SDK uses encryption in transit.</p>
+<p>Ad personalization may depend on region, user preferences and applicable consent status. You can manage your advertising ID in Android settings or delete it on supported devices. Disabling personalization may not stop all advertising or technical data processing. For more information and advertising controls:</p><ul><li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from partner sites and apps</a></li><li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK data disclosure</a></li><li><a href="https://myadcenter.google.com/">Google My Ad Center</a></li></ul><p>Advertising services process data subject to Google's privacy policy.</p>
 <h2>9. Sharing, sale, and security</h2>
-<p>Optix does not sell user data or profile users for advertising. Optix does not transfer its local statistics or preferences to third parties. Optix does not transmit camera data over the network. Local data is held within Android app storage isolation; however, no absolute security guarantee can be made against device access, operating-system conditions, or third-party system components.</p>
+<p>OnenStudioo does not directly sell user data or create its own advertising profiles. Third-party advertising SDK collection and sharing practices are described in section 8.1. Optix does not transfer its local statistics or preferences to third parties. Optix does not transmit camera data over the network. Local data is held within Android app storage isolation; however, no absolute security guarantee can be made against device access, operating-system conditions, or third-party system components.</p>
 <h2>10. Retention</h2>
-<p>Optix does not retain user data on its own servers. Local statistics and preferences may remain on the device until you reset them, clear the app's storage, or uninstall Optix. Resetting statistics does not delete preferences.</p>
+<p>Optix does not retain user data on its own servers. Local statistics and preferences may remain on the device until you reset them, clear the app's storage, or uninstall Optix. Resetting statistics does not delete preferences. Retention of data processed by Google and other advertising providers is governed by their own policies. Clearing local data does not automatically delete data held by those providers. See <a href="https://myaccount.google.com/">Google Account</a> and Google’s Privacy Policy for available controls.</p>
 <h2>11. Children's privacy</h2>
 <p>Optix is not designed specifically for children and is not intended to knowingly collect personal information from children.</p>
 <h2>12. Changes to this policy</h2>
@@ -143,6 +152,6 @@ header{max-width:900px;margin:auto;padding:36px 22px 18px}.brand{font-size:14px;
 <h2>13. Contact</h2>
 <p>Privacy questions or requests: <strong>onenstudioo@gmail.com</strong></p>
 </section></article></main>
-<footer>Optix · Version 1.4.3 · Last updated 20 November 2026</footer>
+<footer>Optix · Version 1.4.4 · Last updated 9 December 2026</footer>
 <script>function setLang(lang){document.querySelectorAll('.policy').forEach(p=>p.classList.toggle('active',p.id===lang));document.getElementById('trBtn').setAttribute('aria-pressed',lang==='tr');document.getElementById('enBtn').setAttribute('aria-pressed',lang==='en');document.documentElement.lang=lang;}</script>
 </body></html>
